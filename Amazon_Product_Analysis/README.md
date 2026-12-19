@@ -25,3 +25,20 @@ Analyzed Amazon product data using Python to understand pricing, discounts, cust
 ## Files
 - Amazon_Product_Analysis.ipynb
 - amazon_cleaned.csv
+
+## Project Visualizations
+
+### 1. Products by Category
+![Category Distribution](01_category_distribution.png)
+
+### 2. Average Rating by Category
+![Average Rating](02_average_rating.png)
+
+### 3. Average Discount by Category
+![Average Discount](03_average_discount.png)
+
+### 4. Actual Price vs Discounted Price
+![Price Comparison](04_price_comparison.png)
+
+### 5. Discount vs Customer Rating
+![Discount vs Rating](05_discount_vs_rating.png)
