@@ -48,5 +48,27 @@ Conclusion
 The analysis highlights important customer segments associated with higher churn and provides data-driven recommendations to support customer retention.
 
 Project Status
+## Project Visualizations
+
+### 1. Customer Churn Distribution
+![Churn Distribution](01_customer_churn_distribution.png)
+
+### 2. Churn by Contract Type
+![Churn by Contract](02_churn_by_contract.png)
+
+### 3. Churn by Internet Service
+![Internet Service](03_churn_by_internet_service.png)
+
+### 4. Monthly Charges vs Churn
+![Monthly Charges](04_monthly_charges_vs_churn.png)
+
+### 5. Churn by Payment Method
+![Payment Method](05_churn_by_payment_method.png)
+
+### 6. Customer Tenure vs Churn
+![Tenure](06_tenure_vs_churn.png)
+
+### 7. Churn by Senior Citizen Status
+![Senior Citizen](07_churn_by_senior_citizen.png)
 
 Completed.
