@@ -71,4 +71,21 @@ Project Status
 ### 7. Churn by Senior Citizen Status
 ![Senior Citizen](07_churn_by_senior_citizen.png)
 
+## Key Business Insights
+
+1. Month-to-month contract customers show higher churn compared with customers on longer-term contracts.
+2. Customers using fiber optic internet show notable churn patterns.
+3. Monthly charges differ between customers who stay and those who leave.
+4. Electronic check users show notable churn patterns.
+5. Customers with shorter tenure are more likely to leave.
+6. Senior citizen status provides an additional customer segmentation perspective.
+
+## Business Recommendations
+
+- Encourage customers to choose long-term contracts through suitable offers.
+- Improve onboarding and engagement for new customers.
+- Review pricing and service quality for high-churn segments.
+- Investigate customer concerns related to payment methods.
+- Develop targeted customer retention campaigns.
+
 Completed.
