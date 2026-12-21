@@ -41,6 +41,23 @@ Skills Demonstrated
 - Interactive Dashboard Development
 - Business Insights and Reporting
 
+  ## Key Business Insights
+
+- Analyzed sales performance across different categories and regions.
+- Identified top-performing products and revenue-generating categories.
+- Compared regional sales to understand differences in performance.
+- Used visualizations to identify sales trends and business opportunities.
+
+## Business Recommendations
+
+- Focus on high-performing product categories.
+- Improve sales strategies in lower-performing regions.
+- Use sales trends to support better business decisions.
+
+## Project Dashboard
+
+[View Interactive Sales Dashboard](Sales_Performance_Dashboard.html)
+
 Project Status
 
 Completed 🎉
