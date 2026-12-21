@@ -37,5 +37,9 @@ This project analyzes employee attrition using HR data to identify patterns and 
 
 ## Conclusion
 This project demonstrates how data analytics can help organizations understand employee attrition and improve workforce planning.
+## HR Analytics Dashboard
+
+![HR Analytics Dashboard](HR_Analytics_Dashboard.png)
 
 Created as part of my Data Analytics Portfolio.
+
